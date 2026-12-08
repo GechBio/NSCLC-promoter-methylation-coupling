@@ -1,0 +1,7 @@
+step,n
+Protein-coding genes with expression (F1),19938
+... with >= 1 promoter probe on 450K (F2a),16384
+... and <= 5% missing methylation (F2b),15855
+"... and expressed, median log2(TPM+1) > 0.585 in LUAD or LUSC (F3)",12760
+... and methylation SD >= 0.03 (F4),7382
+... and non-constant expression (F5) = Tier 2 panel,7382
